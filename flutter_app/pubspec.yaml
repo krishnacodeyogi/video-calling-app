@@ -1,0 +1,53 @@
+name: vidcall
+description: 1-to-1 chat + WebRTC video calling app (custom backend, no third-party video SDKs)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # --- State management ---
+  provider: ^6.1.2
+
+  # --- Networking ---
+  http: ^1.2.2
+  socket_io_client: ^2.0.3+1
+
+  # --- Auth ---
+  google_sign_in: ^6.2.1
+
+  # --- WebRTC ---
+  flutter_webrtc: ^0.11.7
+
+  # --- Push + incoming-call UI ---
+  firebase_core: ^3.4.1
+  firebase_messaging: ^15.1.1
+  flutter_callkit_incoming: ^2.0.4+2
+
+  # --- Local storage / secrets ---
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.2
+
+  # --- Permissions (camera/mic/notif/fullscreen) ---
+  permission_handler: ^11.3.1
+
+  # --- Utilities ---
+  intl: ^0.19.0
+  uuid: ^4.5.0
+  emoji_picker_flutter: ^3.0.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
